@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online - Dominic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">🛍️ Toko Online Dominic</div>
+            <div class="cart-info">
+                <input type="text" class="search-bar" placeholder="Cari produk..." id="searchInput">
+                <button class="cart-btn" onclick="openCart()">
+                    🛒 Keranjang (<span id="cartCount">0</span>)
+                </button>
+            </div>
+        </div>
+
+        <div class="category-filter">
+            <button class="filter-btn active" onclick="filterProducts('all')">Semua</button>
+            <button class="filter-btn" onclick="filterProducts('elektronik')">Elektronik</button>
+            <button class="filter-btn" onclick="filterProducts('fashion')">Fashion</button>
+            <button class="filter-btn" onclick="filterProducts('rumah')">Rumah Tangga</button>
+            <button class="filter-btn" onclick="filterProducts('olahraga')">Olahraga</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Produk akan dimuat dari JavaScript -->
+        </div>
+    </div>
+
+    <!-- Modal Keranjang -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>Keranjang Belanja</h2>
+            <div id="cartItems">
+                <!-- Item keranjang akan dimuat dari JavaScript -->
+            </div>
+            <div class="total" id="cartTotal">Total: Rp 0</div>
+            <button class="checkout-btn" onclick="checkout()" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Notifikasi -->
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
